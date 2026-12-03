@@ -110,7 +110,7 @@ class FileStatsExtractor:
         for channel in channels:
             try:
                 data[channel] = self[channel]
-            except IndexError, KeyError:
+            except (IndexError, KeyError):
                 data[channel] = np.nan
             else:
                 if flatten:
